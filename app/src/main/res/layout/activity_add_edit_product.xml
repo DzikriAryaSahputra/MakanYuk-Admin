@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    tools:context="activities.AddEditProductActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbarAddEdit"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize">
+
+            <ImageButton
+                android:id="@+id/backButtonAddEdit"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="start|center_vertical"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_arrow_back"
+                app:tint="@color/orange" />
+
+            <TextView
+                android:id="@+id/toolbarTitleAddEdit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Tambah Menu"
+                android:textColor="#F57C00"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView style="@style/EditProfileLabel" android:text="Nama Produk"/>
+            <EditText
+                android:id="@+id/editProductName"
+                style="@style/EditProfileEditText"
+                android:hint="Contoh: Nasi Goreng Spesial"
+                android:inputType="textCapWords" />
+
+            <TextView style="@style/EditProfileLabel" android:text="Deskripsi"/>
+            <EditText
+                android:id="@+id/editProductDescription"
+                style="@style/EditProfileEditText"
+                android:hint="Contoh: Nasi goreng dengan ayam, udang..."
+                android:inputType="textMultiLine"
+                android:minHeight="100dp"
+                android:gravity="top"/>
+
+            <TextView style="@style/EditProfileLabel" android:text="Harga"/>
+            <EditText
+                android:id="@+id/editProductPrice"
+                style="@style/EditProfileEditText"
+                android:hint="Contoh: 25000 (tanpa Rp atau titik)"
+                android:inputType="number" />
+
+            <TextView style="@style/EditProfileLabel" android:text="URL Gambar"/>
+            <EditText
+                android:id="@+id/editProductImageUrl"
+                style="@style/EditProfileEditText"
+                android:hint="Tempel link URL gambar produk di sini"
+                android:inputType="textUri" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/switchPilihanHariIni"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/poppins_semibold"
+                android:text="Jadikan 'Pilihan Hari Ini'?"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <TextView style="@style/EditProfileLabel" android:text="Estimasi Waktu (Opsional)"/>
+            <EditText
+                android:id="@+id/editProductEstimation"
+                style="@style/EditProfileEditText"
+                android:hint="Contoh: 25 mins"
+                android:inputType="text" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/buttonSaveProduct"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="32dp"
+                android:background="@drawable/buttonshape_orange"
+                android:fontFamily="@font/roboto_bold"
+                android:text="Simpan Menu"
+                android:textColor="@color/white"
+                android:textSize="18sp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.MakanYukAdmin" parent="Theme.MaterialComponents.Light.NoActionBar">
+
+        <item name="colorPrimary">#F57C00</item>
+        <item name="colorPrimaryVariant">#E65100</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">#F57C00</item>
+        <item name="colorSecondaryVariant">#E65100</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

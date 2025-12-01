@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/admin_background_gradient"
+    tools:context="activities.AdminMainActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Dashboard Admin"
+                android:textColor="#F57C00"
+                android:textSize="34sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/adminWelcomeText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/poppins_medium"
+                android:textSize="16sp"
+                tools:text="Hi, Admin. Welcome back!" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.card.MaterialCardView style="@style/AdminStatCard">
+                        <LinearLayout style="@style/AdminStatCardLayout">
+                            <ImageView style="@style/AdminStatIcon" android:src="@drawable/ic_total_orders" />
+                            <TextView android:id="@+id/adminTotalOrdersText" style="@style/AdminStatNumber" tools:text="75" />
+                            <TextView style="@style/AdminStatLabel" android:text="Total Orders (Bulan Ini)" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView style="@style/AdminStatCard">
+                        <LinearLayout style="@style/AdminStatCardLayout">
+                            <ImageView style="@style/AdminStatIcon" android:src="@drawable/ic_pending" />
+                            <TextView android:id="@+id/adminPendingOrdersText" style="@style/AdminStatNumber" tools:text="357" />
+                            <TextView style="@style/AdminStatLabel" android:text="Total Order Pending" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.card.MaterialCardView style="@style/AdminStatCard">
+                        <LinearLayout style="@style/AdminStatCardLayout">
+                            <ImageView style="@style/AdminStatIcon" android:src="@drawable/ic_cancel" />
+                            <TextView android:id="@+id/adminCanceledOrdersText" style="@style/AdminStatNumber" tools:text="65" />
+                            <TextView style="@style/AdminStatLabel" android:text="Total Canceled (Bulan Ini)" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView style="@style/AdminStatCard">
+                        <LinearLayout style="@style/AdminStatCardLayout">
+                            <ImageView style="@style/AdminStatIcon" android:src="@drawable/ic_revenue" />
+                            <TextView android:id="@+id/adminTotalRevenueText" style="@style/AdminStatNumber" tools:text="Rp1.2M" />
+                            <TextView style="@style/AdminStatLabel" android:text="Total Pendapatan (Bulan Ini)" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+
+            </LinearLayout>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Menu Cepat"
+                android:textColor="@color/black"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <RelativeLayout
+                android:id="@+id/adminAddMenuButton"
+                style="@style/ProfileOptionLayout">
+                <ImageView style="@style/ProfileOptionIcon" android:src="@drawable/ic_add_product" />
+                <TextView style="@style/ProfileOptionText" android:text="Tambah Menu Baru" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/adminAllItemsButton"
+                style="@style/ProfileOptionLayout">
+                <ImageView style="@style/ProfileOptionIcon" android:src="@drawable/ic_menu_list" />
+                <TextView style="@style/ProfileOptionText" android:text="Semua Item Menu" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/adminOrdersButton"
+                style="@style/ProfileOptionLayout">
+                <ImageView style="@style/ProfileOptionIcon" android:src="@drawable/ic_orders_admin" />
+                <TextView style="@style/ProfileOptionText" android:text="Kelola Pesanan Masuk" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/adminManageUsersButton"
+                style="@style/ProfileOptionLayout">
+                <ImageView style="@style/ProfileOptionIcon" android:src="@drawable/ic_manage_users" />
+                <TextView style="@style/ProfileOptionText" android:text="Kelola Pengguna" />
+            </RelativeLayout>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/adminLogoutButton"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="32dp"
+                android:background="@drawable/buttonshape_logout"
+                android:drawableStart="@drawable/ic_logout"
+                android:gravity="center_vertical|start"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:text="Keluar"
+                android:textAllCaps="false"
+                android:textColor="#D32F2F"
+                android:textSize="16sp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
